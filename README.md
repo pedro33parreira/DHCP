@@ -1,5 +1,8 @@
 # 🌐 DHCP Relay & Inter-VLAN Routing Lab (ip helper-address)
 
+<img width="1524" height="1010" alt="image" src="https://github.com/user-attachments/assets/246d64c7-58df-4928-b5df-642bbaf41191" />
+
+
 🌐 DHCP Relay & Inter-VLAN Routing Lab (ip helper-address)
 
 ##📌 Project Overview
